@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Pawar - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="notion-page">
+        <main class="content-wrapper">
+            <!-- Header Title -->
+            <h1 class="portfolio-main-title">Aditya's Portfolio</h1>
+
+            <!-- Profile Section -->
+            <header class="profile-section-new">
+                <div class="profile-left">
+                    <img src="../Projects Pages/assets/HeroImages/ProfileImage.svg" alt="Aditya Pawar"
+                        class="profile-avatar-large">
+                </div>
+
+                <div class="profile-right">
+                    <p class="profile-greeting">Hi, I'm Aditya Pawar,</p>
+                    <p class="profile-bio">A results driven Business Analyst with 2+ years of full-time experience
+                        delivering technology-driven solutions across BFSI domain especially Insurance and underwriting
+                        systems, with hands-on involvement in UAT, SIT, go-live, and regulatory compliance initiatives.
+                        Known for driving clarity between business and technology to ensure on-time, high-quality
+                        delivery.</p>
+
+                    <details class="notion-toggle" open>
+                        <summary>Read More</summary>
+                        <div class="toggle-content">
+                            <ul class="profile-bullet-list">
+                                <li><strong>Execution & Ownership:</strong> High-ownership, detail-oriented professional
+                                    who collaborates effectively with stakeholders, cross-functional engto ensure
+                                    requirement clarity, solution alignment, and smooth go-live execution.</li>
+                                <li><strong>Domain & Technical Expertise:</strong> Strong expertise in BRMS
+                                    configuration, process mapping, workflow analysis, change management, JIRA tracking,
+                                    and API-integrated rule automation, delivering 40% reduction in manual effort, 35%
+                                    operational efficiency gains, and 25-30% performance improvements across
+                                    business-critical systems.</li>
+                                <li><strong>Innovation & Impact:</strong> Designed and implemented AI-enabled debugging
+                                    and troubleshooting tools using strong technical knowledge, reducing issue analysis
+                                    and resolution time by up to 99%, accelerating delivery cycles, and improving
+                                    overall system reliability while maintaining 100% regulatory compliance.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                </div>
+            </header>
+
+            <div class="contact-info new-contact">
+                <span class="contact-item"><span style="font-size: 14px; margin-right: 4px;">📍</span>
+                    <strong>Location:</strong> Noida, India</span>
+                <span class="contact-item"><span style="font-size: 14px; margin-right: 4px;">📞</span>
+                    <strong>Phone:</strong> +91-9111971106</span>
+                <span class="contact-item"><span style="font-size: 14px; margin-right: 4px;">📧</span>
+                    <strong>Email:</strong> <a
+                        href="mailto:adityapawar1002@gmail.com">adityapawar1002@gmail.com</a></span>
+                <span class="contact-item"><span style="font-size: 14px; margin-right: 4px;">🔗</span>
+                    <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aditya-pawar-b94b47212/"
+                        target="_blank">www.linkedin.com</a></span>
+            </div>
+
+            <hr class="notion-divider">
+
+            <!-- Dynamic Content Area -->
+            <div id="dynamic-content">
+                <!-- Case Studies -->
+                <div class="featured-projects-section" style="display: flex; gap: 48px; align-items: flex-start;">
+                    <!-- Left Column -->
+                    <div class="featured-left" style="flex: 1; min-width: 300px;">
+                        <h3 class="section-title">Case Studies</h3>
+                        <details class="notion-toggle" open>
+                            <summary>Summary</summary>
+                            <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;">
+                                <p
+                                    style="font-size: 13px; line-height: 1.6; color: var(--text-color); margin-bottom: 8px;">
+                                    These case studies walk through real production challenges I tackled — from decoding
+                                    complex insurance APIs to automating document-to-database pipelines.
+                                </p>
+                                <p style="font-size: 13px; line-height: 1.8; color: var(--text-color); margin: 0;">
+                                    ⚡ Debugging time cut from hours → minutes<br>
+                                    📉 Up to 99% reduction in manual effort<br>
+                                    🚀 24/7 automated system health monitoring<br>
+                                    🎯 Real-time JIRA classification & routing
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="featured-right" style="flex: 2; min-width: 0;">
+                        <!-- Right column header (Notion style) -->
+                        <div class="notion-tabs-header"
+                            style="display: flex; justify-content: space-between; align-items: center; border-bottom: none; margin-bottom: 16px;">
+                            <div style="display: flex; align-items: center;">
+                                <span
+                                    style="font-size: 14px; color: var(--text-color); padding: 4px 8px; background-color: rgba(255,255,255,0.08); border-radius: 4px;">🗃</span>
+                            </div>
+                            <div class="notion-view-actions"
+                                style="display: flex; gap: 16px; color: var(--text-muted); font-size: 16px;">
+                                <span
+                                    style="cursor: pointer; color: #50a0ff; font-weight: bold; transform: scaleY(0.8); display: inline-block;">≡</span>
+                                <span style="cursor: pointer; font-size: 14px; font-weight: bold;">⇅</span>
+                                <span
+                                    style="cursor: pointer; font-size: 14px; transform: rotate(-45deg); display: inline-block;">⚲</span>
+                            </div>
+                        </div>
+
+                        <div class="gallery-grid"
+                            style="display: grid; grid-template-columns: repeat(auto-fill, minmax(215px,1fr)); gap: 16px; margin-top: 0;">
+                            <a href="../Projects Pages/calcinsight.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/CoverImages/CalcInsight_Cover.svg" alt="CalcInsight"
+                                    class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title">CalcInsight</span>
+                                    <span class="gallery-card-domain">Domain: API Observability</span>
+                                </div>
+                            </a>
+                            <a href="../Projects Pages/doc2db.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/CoverImages/Doc2DB.svg" alt="Doc2DB Pipeline"
+                                    class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title">Doc2DB Pipeline</span>
+                                    <span class="gallery-card-domain">Domain: Automation</span>
+                                </div>
+                            </a>
+                            <a href="../Projects Pages/ticketsense.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/CoverImages/ticketsense_Cover.svg" alt="TicketSense"
+                                    class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title">TicketSense</span>
+                                    <span class="gallery-card-domain">Domain: Workflow Automation</span>
+                                </div>
+                            </a>
+                            <a href="../Projects Pages/pulseguard.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/CoverImages/PulseGuard.svg" alt="PulseGuard"
+                                    class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title">PulseGuard</span>
+                                    <span class="gallery-card-domain">Domain: Monitoring</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="notion-divider">
+
+                <!-- Featured Projects -->
+                <div class="featured-projects-section" style="display: flex; gap: 48px; align-items: flex-start;">
+                    <!-- Left Column -->
+                    <div class="featured-left" style="flex: 1; min-width: 300px;">
+                        <h3 class="section-title">Featured Projects</h3>
+                        <details class="notion-toggle" open>
+                            <summary>Summary</summary>
+                            <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;">
+                                <p
+                                    style="font-size: 13px; line-height: 1.6; color: var(--text-color); margin-bottom: 8px;">
+                                    Purpose-built tools I designed to solve live production pain points — proactive
+                                    monitoring, automated flag validation, and pre-API error detection.
+                                </p>
+                                <p style="font-size: 13px; line-height: 1.8; color: var(--text-color); margin: 0;">
+                                    📊 Real-time visibility across 9+ APIs<br>
+                                    ⚡ 95% reduction in manual validation effort<br>
+                                    🛑 60–80% fewer unnecessary API calls<br>
+                                    🔍 Failure diagnosis time cut by ~65%
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="featured-right" style="flex: 2; min-width: 0;">
+                        <!-- Right column header (Notion style) -->
+                        <div class="notion-tabs-header"
+                            style="display: flex; justify-content: space-between; align-items: center; border-bottom: none; margin-bottom: 16px;">
+                            <div style="display: flex; align-items: center;">
+                                <span
+                                    style="font-size: 14px; color: var(--text-color); padding: 4px 8px; background-color: rgba(255,255,255,0.08); border-radius: 4px;">🗃</span>
+                            </div>
+                            <div class="notion-view-actions"
+                                style="display: flex; gap: 16px; color: var(--text-muted); font-size: 16px;">
+                                <span
+                                    style="cursor: pointer; color: #50a0ff; font-weight: bold; transform: scaleY(0.8); display: inline-block;">≡</span>
+                                <span style="cursor: pointer; font-size: 14px; font-weight: bold;">⇅</span>
+                                <span
+                                    style="cursor: pointer; font-size: 14px; transform: rotate(-45deg); display: inline-block;">⚲</span>
+                            </div>
+                        </div>
+
+                        <div class="gallery-grid"
+                            style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 0;">
+                            <a href="../Projects Pages/apipulse.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/CoverImages/APIPulse_Cover.svg" alt="API Pulse"
+                                    class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title" style="font-size: 13px; line-height: 1.4;">API
+                                        Pulse - Real-Time Monitoring & Failure Intelligence System</span>
+                                    <span class="gallery-card-domain">Domain: Data Validation Systems</span>
+                                </div>
+                            </a>
+                            <a href="../Projects Pages/flagsight.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/CoverImages/FlagSight.svg" alt="FlagSight"
+                                    class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title"
+                                        style="font-size: 13px; line-height: 1.4;">FlagSight - Automated API Flag
+                                        Validation & Audit Engine</span>
+                                    <span class="gallery-card-domain">Domain: Feature Flag Management</span>
+                                </div>
+                            </a>
+                            <a href="../Projects Pages/preapi-validation.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/CoverImages/PreAPI_Cover.svg"
+                                    alt="Pre-API Validation Engine" class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title" style="font-size: 13px; line-height: 1.4;">Pre-API
+                                        Validation Engine</span>
+                                    <span class="gallery-card-domain">Domain: Security & Compliance</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="notion-divider">
+
+                <!-- Professional Experience -->
+                <h3 class="section-title">Professional Experience</h3>
+
+                <div class="experience-list" style="display: flex; flex-direction: column; gap: 16px;">
+                    <details class="notion-toggle">
+                        <summary style="align-items: flex-start;">
+                            <div style="display: flex; flex-direction: column; margin-top: -2px;">
+                                <span>Associate Business Analyst | Newgen Software Technologies Limited, Noida</span>
+                                <span
+                                    style="font-style: italic; font-size: 13px; color: var(--text-color); font-weight: normal; margin-top: 4px;">July
+                                    2024 - Present</span>
+                            </div>
+                        </summary>
+                        <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;"></div>
+                    </details>
+
+                    <details class="notion-toggle">
+                        <summary style="align-items: flex-start;">
+                            <div style="display: flex; flex-direction: column; margin-top: -2px;">
+                                <span>Application Engineer Trainee | Newgen Software Technologies Limited, Noida</span>
+                                <span
+                                    style="font-style: italic; font-size: 13px; color: var(--text-color); font-weight: normal; margin-top: 4px;">January
+                                    2024 - July 2024</span>
+                            </div>
+                        </summary>
+                        <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;"></div>
+                    </details>
+
+                    <details class="notion-toggle">
+                        <summary style="align-items: flex-start;">
+                            <div style="display: flex; flex-direction: column; margin-top: -2px;">
+                                <span>Business Development Executive | Emotech Software Solutions Pvt. Ltd,
+                                    Gwalior</span>
+                                <span
+                                    style="font-style: italic; font-size: 13px; color: var(--text-color); font-weight: normal; margin-top: 4px;">January
+                                    2023 - January 2024 (Part Time)</span>
+                            </div>
+                        </summary>
+                        <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;"></div>
+                    </details>
+
+                    <details class="notion-toggle">
+                        <summary style="align-items: flex-start;">
+                            <div style="display: flex; flex-direction: column; margin-top: -2px;">
+                                <span>Content Developer Intern | Doubtnut-Class 21a Technologies Private Limited</span>
+                                <span
+                                    style="font-style: italic; font-size: 13px; color: var(--text-color); font-weight: normal; margin-top: 4px;">August
+                                    2021 - October 2021</span>
+                            </div>
+                        </summary>
+                        <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;"></div>
+                    </details>
+                </div>
+
+                <hr class="notion-divider">
+
+                <!-- Academic History -->
+                <h3 class="section-title">Academic History</h3>
+
+                <div class="experience-list" style="display: flex; flex-direction: column; gap: 16px;">
+                    <details class="notion-toggle">
+                        <summary style="align-items: flex-start;">
+                            <div style="display: flex; flex-direction: column; margin-top: -2px;">
+                                <span>Bachelor of Technology</span>
+                                <span
+                                    style="font-size: 14px; color: var(--text-color); font-weight: normal; margin-top: 4px;">Automobile
+                                    Engineering | Madhav Institute of Technology and Science, Gwalior</span>
+                            </div>
+                        </summary>
+                        <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;">
+                            <p style="font-size: 14px; color: var(--text-color);">CGPA: 7.6/10 | July 2020 - July 2024
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="notion-toggle">
+                        <summary style="align-items: flex-start;">
+                            <div style="display: flex; flex-direction: column; margin-top: -2px;">
+                                <span>Secondary Education</span>
+                                <span
+                                    style="font-size: 14px; color: var(--text-color); font-weight: normal; margin-top: 4px;">St.
+                                    Joseph's Senior Secondary School, Pipariya, M.P.</span>
+                            </div>
+                        </summary>
+                        <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;">
+                            <p style="font-size: 14px; color: var(--text-color); margin-bottom: 12px;">Class XII (PCM),
+                                CBSE | 2020 | 80%</p>
+                            <p style="font-size: 14px; color: var(--text-color);">Class X, CBSE | 2018 | 80%</p>
+                        </div>
+                    </details>
+                </div>
+
+                <hr class="notion-divider">
+
+                <!-- Skills & Tools -->
+                <h3 class="section-title">Skills & Tools</h3>
+
+                <div class="tabs-container">
+                    <div class="tabs-header notion-tabs-header"
+                        style="display: flex; justify-content: space-between; align-items: center; border-bottom: none; margin-bottom: 20px;">
+                        <div style="display: flex; gap: 16px;">
+                            <button class="tab-btn active notion-tab-btn" data-tab="core-skills"><span
+                                    style="font-size: 14px; margin-right: 4px;">☑</span> Core Skills</button>
+                            <button class="tab-btn notion-tab-btn" data-tab="tools-tech"><span
+                                    style="font-size: 14px; margin-right: 4px;">🌟</span> Tools & Technologies</button>
+                        </div>
+                        <div class="notion-view-actions"
+                            style="display: flex; gap: 16px; color: var(--text-muted); font-size: 16px;">
+                            <span
+                                style="cursor: pointer; color: #50a0ff; font-weight: bold; transform: scaleY(0.8); display: inline-block;">≡</span>
+                            <span style="cursor: pointer; font-size: 14px; font-weight: bold;">⇅</span>
+                            <span
+                                style="cursor: pointer; font-size: 14px; transform: rotate(-45deg); display: inline-block;">⚲</span>
+                        </div>
+                    </div>
+
+                    <div class="tab-content active" id="core-skills">
+                        <div class="skills-grid">
+                            <div class="skill-badge"><span class="skill-icon">📄</span> Business Analysis</div>
+                            <div class="skill-badge"><span class="skill-icon">📄</span> Documentation</div>
+                            <div class="skill-badge"><span class="skill-icon">🗂</span> System Integration</div>
+                            <div class="skill-badge"><span class="skill-icon">🪟</span> Project Management</div>
+                            <div class="skill-badge"><span class="skill-icon">🔭</span> Data & Analytics</div>
+                            <div class="skill-badge"><span class="skill-icon">🔭</span> Power BI</div>
+                            <div class="skill-badge"><span class="skill-icon">🔭</span> MS Excel</div>
+                            <div class="skill-badge"><span class="skill-icon">🔭</span> SQL</div>
+                            <div class="skill-badge"><span class="skill-icon"
+                                    style="opacity: 0; width: 0; margin: 0;"></span>Postman</div>
+                            <div class="skill-badge"><span class="skill-icon"
+                                    style="opacity: 0; width: 0; margin: 0;"></span>MS Visio</div>
+                            <div class="skill-badge"><span class="skill-icon"
+                                    style="opacity: 0; width: 0; margin: 0;"></span>User Stories</div>
+                            <div class="skill-badge"><span class="skill-icon"
+                                    style="opacity: 0; width: 0; margin: 0;"></span>Gap Analysis</div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tools-tech">
+                        <div class="skills-grid">
+                            <div class="skill-badge"><span class="skill-icon">☂</span> JIRA</div>
+                            <div class="skill-badge"><span class="skill-icon">📓</span> Notion</div>
+                            <div class="skill-badge"><span class="skill-icon">✏</span> Lucidchart</div>
+                            <div class="skill-badge"><span class="skill-icon">🌐</span> Salesforce Platform</div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="notion-divider">
+
+                <!-- Certifications & Achievements -->
+                <h3 class="section-title">Certifications & Achievements</h3>
+                <div class="gallery-grid">
+                    <a href="../Certificates/NewgenHighFive.jpg" target="_blank" class="gallery-card">
+                        <img src="../Certificates/NewgenHighFive_Cover.jpg" alt="Newgen High-Five Award"
+                            class="gallery-card-image">
+                        <div class="gallery-card-content">
+                            <span class="gallery-card-title">Newgen High-Five Award</span>
+                        </div>
+                    </a>
+                    <a href="../Certificates/java udemy.pdf" target="_blank" class="gallery-card">
+                        <img src="../Certificates/java udemy_Cover.jpg" alt="The Complete Java Development"
+                            class="gallery-card-image">
+                        <div class="gallery-card-content">
+                            <span class="gallery-card-title">The Complete Java Development</span>
+                        </div>
+                    </a>
+                    <a href="../Certificates/Sql udem.pdf" target="_blank" class="gallery-card">
+                        <img src="../Certificates/Sql udem_Cover.jpg" alt="SQL for beginners" class="gallery-card-image">
+                        <div class="gallery-card-content">
+                            <span class="gallery-card-title">SQL for beginners</span>
+                        </div>
+                    </a>
+                    <a href="../Certificates/python.jpeg" target="_blank" class="gallery-card">
+                        <img src="../Certificates/python.jpeg" alt="Diploma Course in Python" class="gallery-card-image">
+                        <div class="gallery-card-content">
+                            <span class="gallery-card-title">Diploma Course in Python</span>
+                        </div>
+                    </a>
+                    <a href="../Certificates/Shankhnaad CAP.pdf" target="_blank" class="gallery-card">
+                        <img src="../Certificates/Shankhnaad CAP_Cover.jpg" alt="Campus Ambassador"
+                            class="gallery-card-image">
+                        <div class="gallery-card-content">
+                            <span class="gallery-card-title">Campus Ambassador</span>
+                        </div>
+                    </a>
+                </div>
+
+                <hr class="notion-divider">
+
+                <!-- Engineering and 3D Design -->
+                <div class="featured-projects-section" style="display: flex; gap: 48px; align-items: flex-start;">
+                    <!-- Left Column -->
+                    <div class="featured-left" style="flex: 1; min-width: 300px;">
+                        <h3 class="section-title">Engineering and 3D Design</h3>
+                        <details class="notion-toggle" open>
+                            <summary>Summary</summary>
+                            <div class="toggle-content" style="padding-top: 0; padding-bottom: 0;">
+                                <p
+                                    style="font-size: 13px; line-height: 1.6; color: var(--text-color); margin-bottom: 8px;">
+                                    With a B.Tech in Automobile Engineering, 3D modelling, simulation, and rendering
+                                    weren't just coursework — they were a deep dive into how things are built, tested,
+                                    and visualized.
+                                </p>
+                                <p
+                                    style="font-size: 13px; line-height: 1.8; color: var(--text-color); margin-bottom: 8px;">
+                                    🔧 CAD modelling & mechanical assemblies<br>
+                                    🎨 Photorealistic rendering & visualization<br>
+                                    🧪 Stress analysis & simulation workflows
+                                </p>
+                                <p
+                                    style="font-size: 13px; line-height: 1.6; color: var(--text-color); margin: 0; font-style: italic;">
+                                    What started as an engineering necessity turned into a creative hobby — one I still
+                                    pursue alongside my analytics career.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="featured-right" style="flex: 2; min-width: 0;">
+                        <!-- Right column header (Notion style) -->
+                        <div class="notion-tabs-header"
+                            style="display: flex; justify-content: space-between; align-items: center; border-bottom: none; margin-bottom: 16px;">
+                            <div style="display: flex; align-items: center;">
+                                <span
+                                    style="font-size: 14px; color: var(--text-color); padding: 4px 8px; background-color: rgba(255,255,255,0.08); border-radius: 4px;">🗃</span>
+                            </div>
+                            <div class="notion-view-actions"
+                                style="display: flex; gap: 16px; color: var(--text-muted); font-size: 16px;">
+                                <span
+                                    style="cursor: pointer; color: #50a0ff; font-weight: bold; transform: scaleY(0.8); display: inline-block;">≡</span>
+                                <span style="cursor: pointer; font-size: 14px; font-weight: bold;">⇅</span>
+                                <span
+                                    style="cursor: pointer; font-size: 14px; transform: rotate(-45deg); display: inline-block;">⚲</span>
+                            </div>
+                        </div>
+
+                        <div class="gallery-grid"
+                            style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin-top: 0;">
+                            <a href="../Projects Pages/3d-modelling.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/HeroImages/Modelling.svg" alt="3D Modelling"
+                                    class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title">3D Modelling</span>
+                                </div>
+                            </a>
+                            <a href="../Projects Pages/simulation.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/HeroImages/Simulation.svg" alt="Simulation and Analysis"
+                                    class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title">Simulation and Analysis</span>
+                                </div>
+                            </a>
+                            <a href="../Projects Pages/rendering.html" class="gallery-card">
+                                <img src="../Projects Pages/assets/HeroImages/Rendering.svg"
+                                    alt="Rendering & Visualization" class="gallery-card-image">
+                                <div class="gallery-card-content">
+                                    <span class="gallery-card-title">Rendering & Visualization</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <footer class="portfolio-footer">
+                    <h3 class="section-title">Wrapping Things Up</h3>
+                    <p class="footer-text" style="margin-bottom: 16px;">Thank you for taking the time to explore my
+                        portfolio. Whether it's refining business processes, designing better systems, or bringing
+                        clarity to complexity, I'm passionate about using analysis to create impact.</p>
+                    <p class="footer-text">If you'd like to connect, collaborate, or discuss how BA practices can
+                        transform ideas into value, feel free to reach out!</p>
+
+                    <div class="footer-callout">
+                        <div class="footer-link-block">
+                            <span class="footer-icon">📩</span>
+                            <span><strong>Reach out:</strong> <a
+                                    href="mailto:adityapawar1002@gmail.com">adityapawar1002@gmail.com</a></span>
+                        </div>
+                        <div class="footer-link-block">
+                            <span class="footer-icon">💼</span>
+                            <span><strong>Connect on LinkedIn:</strong> <a
+                                    href="https://www.linkedin.com/in/aditya-pawar-b94b47212/"
+                                    target="_blank">www.linkedin.com</a></span>
+                        </div>
+                        <div class="footer-link-block">
+                            <span class="footer-icon">📎</span>
+                            <span><strong>View my resume:</strong> <a
+                                    href="https://drive.google.com/drive/folders/1LVRGQH895Tv9kURvZ2pmlfb_qJI8-uvn?usp=sharing"
+                                    target="_blank">Resume<span>
+                        </div>
+                    </div>
+
+                    <p class="footer-note" style="text-align: left; margin-top: 24px;">Thanks again for stopping by 😉
+                    </p>
+                </footer>
+            </div>
+        </main>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
